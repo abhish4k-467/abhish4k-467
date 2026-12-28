@@ -27,6 +27,7 @@ I also built [**AI Discovery Engine**](https://github.com/abhish4k-467/ai_discov
   <img src="./toolkit/scikit-learn.svg" alt="scikit-learn" height="36">
   <img src="./toolkit/numpy.svg" alt="NumPy" height="36">
   <img src="./toolkit/pandas.svg" alt="pandas" height="36">
+  <img src="./toolkit/hugging-face.svg" alt="Hugging Face Hub" height="36">
 </p>
 
 ### <img src="./toolkit/chip.svg" alt="" align="absmiddle"> &nbsp;Inference & model serving
@@ -36,6 +37,7 @@ I also built [**AI Discovery Engine**](https://github.com/abhish4k-467/ai_discov
   <img src="./toolkit/onnx-runtime.svg" alt="ONNX Runtime" height="36">
   <img src="./toolkit/vllm.svg" alt="vLLM" height="36">
   <img src="./toolkit/ollama.svg" alt="Ollama" height="36">
+  <img src="./toolkit/groq.svg" alt="Groq" height="36">
 </p>
 
 ### <img src="./toolkit/terminal.svg" alt="" align="absmiddle"> &nbsp;Languages & deployment
