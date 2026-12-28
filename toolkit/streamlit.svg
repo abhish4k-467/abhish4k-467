@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="36" viewBox="0 0 114 36">
+  <rect x=".5" y=".5" width="113" height="35" rx="9" fill="#1B212B" stroke="#363E49"/>
+  <svg x="11" y="8" width="20" height="20" fill="#FF4B4B" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Streamlit</title><path d="M16.673 11.32l6.862-3.618c.233-.136.554.12.442.387L20.463 17.1zm-8.556-.229l3.473-5.187c.203-.328.578-.316.793-.028l7.886 11.75zm-3.375 7.25c-.28 0-.835-.284-.993-.716l-3.72-9.46c-.118-.331.139-.614.48-.464l19.474 10.306c-.149.147-.453.337-.72.334z"/></svg>
+  <text x="39" y="23" font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" font-size="14" fill="#F2F4F7">Streamlit</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="36" viewBox="0 0 91 36">
+  <rect x=".5" y=".5" width="90" height="35" rx="9" fill="#1B212B" stroke="#363E49"/>
+  <svg x="11" y="8" width="20" height="20" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>vLLM</title><path d="M0 4.973h9.324V23L0 4.973z" fill="#FDB515"></path><path d="M13.986 4.351L22.378 0l-6.216 23H9.324l4.662-18.649z" fill="#30A2FF"></path></svg>
+  <text x="39" y="23" font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" font-size="14" fill="#F2F4F7">vLLM</text>
+</svg>
