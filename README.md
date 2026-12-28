@@ -4,7 +4,7 @@
   <img width="100%" src="./about-dark.svg" alt="Hi, I’m Abhishek. I build voice agents and AI search tools. A little robot in orange headphones waves hello.">
 </picture>
 
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/abh1shek-mitra/"><img src="./contact/linkedin.svg" alt="Connect on LinkedIn" height="36"></a>
   <a href="https://x.com/n0t_abh1shek"><img src="./contact/x.svg" alt="Abhishek on X" height="36"></a>
   <a href="mailto:abhishekmitra.work@zohomail.in"><img src="./contact/email.svg" alt="Email Abhishek" height="36"></a>
