@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="36" viewBox="0 0 98 36">
+  <rect x=".5" y=".5" width="97" height="35" rx="9" fill="#1B212B" stroke="#363E49"/>
+  <path fill="#F2F4F7" fill-rule="evenodd" d="M12 9h6.1l4.9 6.5L28.7 9H31l-6.9 7.9L31.6 27h-6.1l-5.3-7.1L14 27h-2.3l7.4-8.5zm3.1 1.6 11.2 14.8h2.2L17.3 10.6z"/>
+  <text x="39" y="23" font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" font-size="14" fill="#F2F4F7">Follow</text>
+</svg>
