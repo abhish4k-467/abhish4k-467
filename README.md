@@ -7,7 +7,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/abh1shek-mitra/"><img src="./contact/linkedin.svg" alt="Connect on LinkedIn" height="36"></a>
   <a href="https://x.com/n0t_abh1shek"><img src="./contact/x.svg" alt="Abhishek on X" height="36"></a>
-  <a href="mailto:abhishekmitra.work@zohomail.in"><img src="./contact/email.svg" alt="Email Abhishek" height="36"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abhishekmitra.work%40zohomail.in" title="Compose in Gmail to abhishekmitra.work@zohomail.in"><img src="./contact/email.svg" alt="Work email" height="36"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abhishekmitra436%40gmail.com" title="Compose in Gmail to abhishekmitra436@gmail.com"><img src="./contact/personal-email.svg" alt="Personal email" height="36"></a>
 </p>
 
 When I built [**Sellix**](https://github.com/abhish4k-467/sellix-omni-voice-agent), I focused on a small detail that makes conversations feel natural. You can interrupt the voice agent mid-sentence and it’ll stop to listen.
