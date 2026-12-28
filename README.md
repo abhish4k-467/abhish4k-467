@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./about-light.svg">
-  <img width="100%" src="./about-dark.svg" alt="Hi, I’m Abhishek. I build voice agents and AI search tools. A little robot in orange headphones waves hello.">
+  <img width="100%" src="./about-dark.svg" alt="Hi, I’m Abhishek. I build voice agents and AI search tools. A robot in orange headphones pauses mid-wave when interrupted, then picks up where it left off.">
 </picture>
 
 <p align="center">
